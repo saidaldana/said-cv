@@ -10,7 +10,7 @@ const root = path.join(__dirname, "..");
 const outDir = path.join(root, "public");
 
 fs.mkdirSync(outDir, { recursive: true });
-for (const file of ["index.html", "robots.txt", "sitemap.xml"]) {
+for (const file of ["index.html", "robots.txt", "sitemap.xml", "google8bbb10d599daa602.html"]) {
   fs.copyFileSync(path.join(root, file), path.join(outDir, file));
   console.log(`copy-to-public: ${file} → public/${file}`);
 }
